@@ -55,7 +55,7 @@ The Omega v1.5 adds the SD card and SPI bus fixes from the [Uzebox v5.1](https:/
 | Component Image | Schematic Reference | Description | DigiKey part number |
 | ----- | ----- | ----- | ----- |
 | <img src="../V1.1.1/assets/guide/image66.png" alt="Uzebox Omega PCB" width="250" > | N/A | Uzebox Omega v1.5 printed circuit board (PCB) | N/A |
-| <img src="../V1.1.1/assets/guide/image42.png" alt="Power Jack" width="250" > | N/A | DC power jack | CP-002A-ND |
+| <img src="../V1.1.1/assets/guide/image42.png" alt="Power Jack" width="250" > | U5 | DC power jack | CP-002A-ND |
 | <img src="../V1.1.1/assets/guide/image36.png" alt="Audio RCA Jack" width="250" > | AUDIO | Audio output RCA jack (Red or white) - optional | CP-1420-ND |
 | <img src="../V1.1.1/assets/guide/image67.png" alt="Mini DIN RGB SCART AV output" width="250" > | X1 | A female, 9 pin mini DIN socket | 2092-KMDGX-9S-BS-1-ND |
 | <img src="../V1.1.1/assets/guide/image68.png" alt="Right-angled ISP programming port" width="250" > | ISP | Right-angled Atmega644 programming ports are preferred over vertical ones. | 2057-BHR-06-HUA-ND or 75867-231LF-ND |
@@ -79,7 +79,7 @@ The Omega v1.5 adds the SD card and SPI bus fixes from the [Uzebox v5.1](https:/
 | <img src="../V1.1.1/assets/guide/image23.png" alt="3.3V Voltage Regulator" width="250" > | IC1 | 3.3V voltage regulator | MCP1700-3302E/TO-ND |
 | <img src="../V1.1.1/assets/guide/image33.png" alt="5V Voltage Regulator" width="250" > | IC2 | 5.0V voltage regulator | MC7805ACTGOS-ND |
 | <img src="../V1.1.1/assets/guide/image35.png" alt="Rectifier Diode" width="250" > | D1 | Rectifier diode | 641-1310-1-ND |
-| (no picture) | D2 | BAT85 Schottky diode. A small glass diode with a black band at one end. | BAT85S-TAPCT-ND |
+| <img src="assets/guide/BAT85S-TAPCT-ND.jpg" alt="Rectifier Diode" width="250" > | D2 | BAT85 Schottky diode. A small glass diode with a black band at one end. | BAT85S-TAPCT-ND |
 | <img src="../V1.1.1/assets/guide/image58.png" alt="LED" width="250" > | LED1 | Power	LED | 67-1056-ND |
 | <img src="../V1.1.1/assets/guide/image80.jpg" alt="DIP-8 Socket" width="250" > | U6 | SPI SRAM socket - optional | AE9986-ND |
 | <img src="../V1.1.1/assets/guide/image81.jpg" alt="1Mb SPI SRAM" width="250" > | U6 | 1Mb (128KB) SPI SRAM IC - optional | 23LC1024-I/P-ND |
