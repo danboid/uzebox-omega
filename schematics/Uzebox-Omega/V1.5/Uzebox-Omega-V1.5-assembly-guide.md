@@ -31,16 +31,16 @@ For Uzebox Omega revision v1.5
 
 The Omega v1.5 adds the SD card and SPI bus fixes from the [Uzebox v5.1](https://github.com/Uzebox/uzebox/tree/UzeboxV5.1), uses pin PA6 to switch the optional ESP-12 WiFi module on and off as the Uzebox v5.1 does, and builds the CVBS video sync fix into the PCB. Compared with the v1.1.1, these parts are new or different:
 
-| Part | Value | Notes |
-| :---- | :---- | :---- |
-| **D2** | BAT85 Schottky diode | Replaces the 301Ω resistor R26. It only works one way round: the band goes towards the ATmega. |
-| **R29** | 3.16KΩ | Was 562Ω. |
-| **R14** | 301Ω | New. Mounted standing upright, next to the SD card resistors. |
-| **R13** | 562Ω | New. The CVBS video sync fix, mounted standing upright next to the CVBS jack footprint. It replaces the JP1 header and the hand-soldered "video fix" resistor of older Omegas. |
-| **R15** | 3.16KΩ | New. Next to the SPI SRAM socket (U6). |
-| **R16** | 3.16KΩ | New. Next to the EXT header. |
-| **R12** | 10KΩ | Optional, as on older Omegas. |
-| **C19** | 100nF | Optional, as on older Omegas. |
+| Part | Value | DigiKey part number | Notes |
+| :---- | :---- | :---- | :---- |
+| **D2** | BAT85 Schottky diode | BAT85S-TAPCT-ND | Replaces the 301Ω resistor R26. It only works one way round: the band goes towards the ATmega. |
+| **R29** | 3.16KΩ | 3.16KXBK-ND | Was 562Ω. |
+| **R14** | 301Ω | 301XBK-ND | New. Mounted standing upright, next to the SD card resistors. |
+| **R13** | 562Ω | 562XBK-ND | New. The CVBS video sync fix, mounted standing upright next to the CVBS jack footprint. It replaces the JP1 header and the hand-soldered "video fix" resistor of older Omegas. |
+| **R15** | 3.16KΩ | 3.16KXBK-ND | New. Next to the SPI SRAM socket (U6). |
+| **R16** | 3.16KΩ | 3.16KXBK-ND | New. Next to the EXT header. |
+| **R12** | 10KΩ | 10.0KXBK-ND | Optional, as on older Omegas. Not in the DigiKey BOM. |
+| **C19** | 100nF | 478-3192-ND | Optional, as on older Omegas. Not in the DigiKey BOM (it is the same part as C3, C4, C5 and C12). |
 
 <p align="center"><img src="assets/guide/omega-v1.5-new-parts.png" alt="Omega v1.5 board with the new and changed parts highlighted" width="800"></p>
 
@@ -52,37 +52,37 @@ The Omega v1.5 adds the SD card and SPI bus fixes from the [Uzebox v5.1](https:/
 > [!TIP] 
 > Click on the images for a bigger view.
 -->
-| Component Image | Schematic Reference | Description |
-| ----- | ----- | ----- |
-| <img src="../V1.1.1/assets/guide/image66.png" alt="Uzebox Omega PCB" width="250" > | N/A 		 | Uzebox Omega v1.5 printed circuit board (PCB)   		 |
-| <img src="../V1.1.1/assets/guide/image42.png" alt="Power Jack" width="250" > | N/A 		 | DC power jack 		 |		 		 |
-| <img src="../V1.1.1/assets/guide/image36.png" alt="Audio RCA Jack" width="250" > | AUDIO 		 | Audio output RCA jack (Red or white) - optional		 |
-| <img src="../V1.1.1/assets/guide/image67.png" alt="Mini DIN RGB SCART AV output" width="250" > | X1 		 | A female, 9 pin mini DIN socket 			 		 |
-| <img src="../V1.1.1/assets/guide/image68.png" alt="Right-angled ISP programming port" width="250" > | ISP 		 | Right-angled Atmega644 programming ports are preferred over vertical ones. 					 		 |
-| <img src="../V1.1.1/assets/guide/image29.png" alt="Extension Header" width="250" > | EXT 		 | Extension port header - optional		 |
-| <img src="../V1.1.1/assets/guide/image52.png" alt="DIP-40 Socket" width="250" >  | MCU 	 | DIP-40 socket for the Atmega644 							 |
-| <img src="../V1.1.1/assets/guide/image12.png" alt="Tactile Switches" width="250" >  | POWER / RESET  | Tactile 	switches (x2) 				 |
-| <img src="../V1.1.1/assets/guide/image50.png" alt="SD Card Socket" width="250" >  | SD/MMC 		 | Secure Digital memory card socket. One of the two possible models has a soldering wing on the right side only. |
-| <img src="../V1.1.1/assets/guide/image3.png" alt="SNES Connector" width="250" >  | SNESP1 SNESP2 	 		 | SNES gamepad connectors (x2)			 		 |
-| <img src="../V1.1.1/assets/guide/image39.png" alt="18pF Capacitors" width="250" >  | C1,C2 		 | 18pF ceramic capacitors		 		 |
-| <img src="../V1.1.1/assets/guide/image21.jpg" alt="100nF Capacitors" width="250" >  | C3,C4,C5, C12 	 | .10uF (100nF) ceramic capacitors 	 |
-| <img src="../V1.1.1/assets/guide/image22.png" alt=".33uF Capactitor" width="250" >  | C11 | .33uF (330nF) ceramic capacitor 	 |		 |		 |
-| <img src="../V1.1.1/assets/guide/image1.png" alt="1uF Capacitors" width="250" >  | C16,C20 | 1uF electrolytic capacitors 	 |
-| <img src="../V1.1.1/assets/guide/image41.png" alt="301 Ohm Resistor" width="250" >  | R2,R14, R27,R28  | Resistor 301Ω 1% (Orange, black, brown, black, brown) 		 |
-| <img src="../V1.1.1/assets/guide/image53.png" alt="560 Ohm Resistor" width="250" >  | R13,R30, R31 | Resistor 562Ω 1% (Green, blue, red, black, brown) 	 |
-| <img src="../V1.1.1/assets/guide/image48.png" alt="806 Ohm Resistor" width="250" >  | R3,R6,R10,R18 		 | Resistor 806Ω 1% (Gray, black, blue, black, brown)	 |
-| <img src="../V1.1.1/assets/guide/image4.png" alt="1.58K Ohm Resistor " width="250" >  | R5,R9,R17	 | Resistor 1.58KΩ 1% (Brown, green, gray, brown, brown)  |
-| <img src="../V1.1.1/assets/guide/image59.png" alt="3.16K Ohm Resitor" width="250" >  | R1,R8,R15, R16,R22,R29	 | Resistor 3.16KΩ 1% (Orange, brown, blue, brown, brown) 	 |
-| (no picture) | R4 | Resistor 162Ω 1% (Brown, blue, red, black, brown). Any value from 150Ω to 220Ω will do. |
-| <img src="../V1.1.1/assets/guide/image51.png" alt="Atmega644 Microcontroller" width="250" >  | MCU 	 | ATmega644 microcontroller 			 		 |
-| <img src="../V1.1.1/assets/guide/image54.png" alt="Crystal" width="250" >  | XTAL | 28.63636Mhz crystal  |			 		 |
-| <img src="../V1.1.1/assets/guide/image23.png" alt="3.3V Voltage Regulator" width="250" >  | IC1 	 | 3.3V voltage regulator  |
-| <img src="../V1.1.1/assets/guide/image33.png" alt="5V Voltage Regulator" width="250" >  | IC2 	 | 5.0V voltage regulator 		 |
-| <img src="../V1.1.1/assets/guide/image35.png" alt="Rectifier Diode" width="250" >  | D1  | Rectifier diode 			 |
-| (no picture) | D2  | BAT85 Schottky diode. A small glass diode with a black band at one end. |
-| <img src="../V1.1.1/assets/guide/image58.png" alt="LED" width="250" >  | LED1	 | Power	LED  |
-| <img src="../V1.1.1/assets/guide/image80.jpg" alt="DIP-8 Socket" width="250" >  | U6	 | SPI SRAM socket - optional |
-| <img src="../V1.1.1/assets/guide/image81.jpg" alt="1Mb SPI SRAM" width="250" >  | U6	 | 1Mb (128KB) SPI SRAM IC - optional |
+| Component Image | Schematic Reference | Description | DigiKey part number |
+| ----- | ----- | ----- | ----- |
+| <img src="../V1.1.1/assets/guide/image66.png" alt="Uzebox Omega PCB" width="250" > | N/A | Uzebox Omega v1.5 printed circuit board (PCB) | N/A |
+| <img src="../V1.1.1/assets/guide/image42.png" alt="Power Jack" width="250" > | N/A | DC power jack | CP-002A-ND |
+| <img src="../V1.1.1/assets/guide/image36.png" alt="Audio RCA Jack" width="250" > | AUDIO | Audio output RCA jack (Red or white) - optional | CP-1420-ND |
+| <img src="../V1.1.1/assets/guide/image67.png" alt="Mini DIN RGB SCART AV output" width="250" > | X1 | A female, 9 pin mini DIN socket | 2092-KMDGX-9S-BS-1-ND |
+| <img src="../V1.1.1/assets/guide/image68.png" alt="Right-angled ISP programming port" width="250" > | ISP | Right-angled Atmega644 programming ports are preferred over vertical ones. | 2057-BHR-06-HUA-ND or 75867-231LF-ND |
+| <img src="../V1.1.1/assets/guide/image29.png" alt="Extension Header" width="250" > | EXT | Extension port header - optional | 10129381-916001BLF-ND |
+| <img src="../V1.1.1/assets/guide/image52.png" alt="DIP-40 Socket" width="250" > | MCU | DIP-40 socket for the Atmega644 | 3M5471-ND |
+| <img src="../V1.1.1/assets/guide/image12.png" alt="Tactile Switches" width="250" > | POWER / RESET | Tactile 	switches (x2) | TS02-66-43-BK-100-LCR-D |
+| <img src="../V1.1.1/assets/guide/image50.png" alt="SD Card Socket" width="250" > | SD/MMC | Secure Digital memory card socket. One of the two possible models has a soldering wing on the right side only. | 732-3816-1-ND |
+| <img src="../V1.1.1/assets/guide/image3.png" alt="SNES Connector" width="250" > | SNESP1 SNESP2 | SNES gamepad connectors (x2) | Not sold by DigiKey. <a href="https://vi.aliexpress.com/item/32828261927.html">AliExpress</a> |
+| <img src="../V1.1.1/assets/guide/image39.png" alt="18pF Capacitors" width="250" > | C1,C2 | 18pF ceramic capacitors | 399-9718-ND |
+| <img src="../V1.1.1/assets/guide/image21.jpg" alt="100nF Capacitors" width="250" > | C3,C4,C5, C12 | .10uF (100nF) ceramic capacitors | 478-3192-ND |
+| <img src="../V1.1.1/assets/guide/image22.png" alt=".33uF Capactitor" width="250" > | C11 | .33uF (330nF) ceramic capacitor | 478-5733-ND |
+| <img src="../V1.1.1/assets/guide/image1.png" alt="1uF Capacitors" width="250" > | C16,C20 | 1uF electrolytic capacitors | 399-ESK105M350AE3AA-ND |
+| <img src="../V1.1.1/assets/guide/image41.png" alt="301 Ohm Resistor" width="250" > | R2,R14, R27,R28 | Resistor 301Ω 1% (Orange, black, brown, black, brown) | 301XBK-ND |
+| <img src="../V1.1.1/assets/guide/image53.png" alt="560 Ohm Resistor" width="250" > | R13,R30, R31 | Resistor 562Ω 1% (Green, blue, red, black, brown) | 562XBK-ND |
+| <img src="../V1.1.1/assets/guide/image48.png" alt="806 Ohm Resistor" width="250" > | R3,R6,R10,R18 | Resistor 806Ω 1% (Gray, black, blue, black, brown) | 806XBK-ND |
+| <img src="../V1.1.1/assets/guide/image4.png" alt="1.58K Ohm Resistor " width="250" > | R5,R9,R17 | Resistor 1.58KΩ 1% (Brown, green, gray, brown, brown) | 1.58KXBK-ND |
+| <img src="../V1.1.1/assets/guide/image59.png" alt="3.16K Ohm Resitor" width="250" > | R1,R8,R15, R16,R22,R29 | Resistor 3.16KΩ 1% (Orange, brown, blue, brown, brown) | 3.16KXBK-ND |
+| (no picture) | R4 | Resistor 162Ω 1% (Brown, blue, red, black, brown). Any value from 150Ω to 220Ω will do. | 13-MFR-25FBF52-162R-ND |
+| <img src="../V1.1.1/assets/guide/image51.png" alt="Atmega644 Microcontroller" width="250" > | MCU | ATmega644 microcontroller | ATMEGA644A-PU |
+| <img src="../V1.1.1/assets/guide/image54.png" alt="Crystal" width="250" > | XTAL | 28.63636Mhz crystal | XC1728-ND |
+| <img src="../V1.1.1/assets/guide/image23.png" alt="3.3V Voltage Regulator" width="250" > | IC1 | 3.3V voltage regulator | MCP1700-3302E/TO-ND |
+| <img src="../V1.1.1/assets/guide/image33.png" alt="5V Voltage Regulator" width="250" > | IC2 | 5.0V voltage regulator | MC7805ACTGOS-ND |
+| <img src="../V1.1.1/assets/guide/image35.png" alt="Rectifier Diode" width="250" > | D1 | Rectifier diode | 641-1310-1-ND |
+| (no picture) | D2 | BAT85 Schottky diode. A small glass diode with a black band at one end. | BAT85S-TAPCT-ND |
+| <img src="../V1.1.1/assets/guide/image58.png" alt="LED" width="250" > | LED1 | Power	LED | 67-1056-ND |
+| <img src="../V1.1.1/assets/guide/image80.jpg" alt="DIP-8 Socket" width="250" > | U6 | SPI SRAM socket - optional | AE9986-ND |
+| <img src="../V1.1.1/assets/guide/image81.jpg" alt="1Mb SPI SRAM" width="250" > | U6 | 1Mb (128KB) SPI SRAM IC - optional | 23LC1024-I/P-ND |
 
 ## Tools required
 
