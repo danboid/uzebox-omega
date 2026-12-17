@@ -219,15 +219,17 @@ An ISP programmer is required to flash the ATMega644 with the bootloader and gam
 
 ## Recommended shielded CSYNC RGB SCART cables
 
+[Sega Mega Drive 2 & Genesis 2 RGB Scart Cable](https://coolnovelties.co.uk/shop/sega-mega-drive-ii-genesis-ii/85-sega-mega-drive-2-genesis-2-rgb-scart-cable-070569350505.html) Foil screened CSYNC cable with an additional copper braided layer. Good quality cable at a great price. Cool Novelties were the first company ever to advertise a product being compatible with the Uzebox Omega.
+
 [Sega Mega Drive 2 / Genesis 2 RGB SCART PACKAPUNCH PRO CABLE](https://www.retrogamingcables.co.uk/sega-mega-drive-2-sega-genesis-2-rgb-av-scart-cable-tv-lead)
 
 [Sega Mega Drive/Genesis 2 RGB SCART Cable](https://www.retroupgrades.co.uk/product/md2-scart/)
 
 ## Uzebox Omega compatible SCART to HDMI converters
 
-The advantages of the [LEVELHIKE HDMI converter cable](https://www.amazon.com/gp/product/B07Z5W7QS7/) are its small size and its integrated cable means you don't also need to buy a shielded cable to get good sound quality from the SCART cable. The down side is that it is only really compatible with the Mega Drive and the Uzebox Omega.
+[LiNKFOR SCART to HDMI Converter](https://www.amazon.co.uk/LiNKFOR-Converter-Adapter-Supports-Headphone-Scart-HDMI/dp/B078JJMR5J/) The LiNKFOR converter accurately reproduces the Omega's colours and gives a good quality picture. I have also successfully tested this adapter with my Amiga and Atari ST(e) computers and it features SPDIF optical audio output.
 
-[LiNKFOR SCART to HDMI Converter](https://www.amazon.co.uk/LiNKFOR-Converter-Adapter-Supports-Headphone-Scart-HDMI/dp/B078JJMR5J/)
+The advantages of the [LEVELHIKE HDMI converter cable](https://www.amazon.com/gp/product/B07Z5W7QS7/) are its small size and its integrated cable means you don't also need to buy a shielded cable to get good sound quality from the SCART cable. The down side is that it is only really compatible with the Mega Drive and the Uzebox Omega and the colours aren't accurate, at least not for the Omega.
 
 [deleyCON SCART to HDMI Converter](https://www.amazon.es/dp/B06XR89RZN?ref=ppx_yo2ov_dt_b_fed_asin_title)
 
